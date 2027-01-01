@@ -1,0 +1,6 @@
+{
+  "name": "Nataniel Jaworski — Cinematic Room Videos",
+  "description": "Portfolio showcasing immersive promotional walkthrough videos crafted directly from still room photography for hotels, villas, and rentals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
